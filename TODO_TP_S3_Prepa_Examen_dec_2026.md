@@ -17,7 +17,7 @@
 | --------------------------------- | --------------------------------------------------- |
 | Étudiant 1 : nom, prénom          | RAZAFINDRAIBE Tsilavina Mendrika Fanantenana                  |
 | Étudiant 1 : numéro étudiant      | ETU004634                                           |
-| Étudiant 1 : user Git             |                                                     |
+| Étudiant 1 : user Git             | Tsilaviina                                                     |
 | Étudiant 2 : nom, prénom          | RAVALOMANANA Famenontsoa Tokiniaina                    |
 | Étudiant 2 : numéro étudiant      | ETU004935                                           |
 | Étudiant 2 : user Git             |                                                     |
@@ -54,30 +54,30 @@
 
 ## 1. Conception de la base de données
 
-| ✔   | Tâche                                                                                              | Qui        | Statut  | Remarque |
-| --- | -------------------------------------------------------------------------------------------------- | ---------- | ------- | -------- |
+| ✔    | Tâche                                                                                              | Qui        | Statut  | Remarque |
+| ---- | -------------------------------------------------------------------------------------------------- | ---------- | ------- | -------- |
 | [ x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Etudiant 2 | À faire |          |
 | [ x] | Modèle conceptuel de données (MCD) dessiné                                                         | Etudiant 2 | À faire |          |
-| [ ] | Modèle logique de données (MLD) rédigé                                                             | Etudiant 2 | À faire |          |
-| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  | Etudiant 2 | À faire |          |
-| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             | Etudiant 2 | À faire |          |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    | Etudiant 2 | À faire |          |
-| [ ] | Table des pannes de moto (date de début, date de fin)                                              | Etudiant 2 | À faire |          |
-| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          | Etudiant 2 | À faire |          |
+| [ x] | Modèle logique de données (MLD) rédigé                                                             | Etudiant 2 | À faire |          |
+| [x ] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  | Etudiant 2 | À faire |          |
+| [x ] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             | Etudiant 2 | À faire |          |
+| [x ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    | Etudiant 2 | À faire |          |
+| [x ] | Table des pannes de moto (date de début, date de fin)                                              | Etudiant 2 | À faire |          |
+| [x ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          | Etudiant 2 | À faire |          |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
 ## 2. Jeu de données de test
 
-| ✔   | Tâche                                                                         | Qui            | Statut  | Remarque |
-| --- | ----------------------------------------------------------------------------- | -------------- | ------- | -------- |
-| [ ] | Script `insert_data.sql` créé                                                 | Etudiant 1     | À faire |          |
-| [ ] | Au moins 4 motos et 4 livreurs                                                | Etudiant 1<br> | À faire |          |
-| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances         | Etudiant 1<br> | À faire |          |
-| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour      | Etudiant 1<br> | À faire |          |
-| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | Etudiant 1<br> | À faire |          |
-| [ ] | Pannes insérées, dont une qui chevauche deux mois                             | Etudiant 1     | À faire |          |
-|     |                                                                               |                |         |          |
+| ✔    | Tâche                                                                         | Qui            | Statut  | Remarque |
+| ---- | ----------------------------------------------------------------------------- | -------------- | ------- | -------- |
+| [x ] | Script `insert_data.sql` créé                                                 | Etudiant 1     | À faire |          |
+| [x ] | Au moins 4 motos et 4 livreurs                                                | Etudiant 1<br> | À faire |          |
+| [x ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances         | Etudiant 1<br> | À faire |          |
+| [x ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour      | Etudiant 1<br> | À faire |          |
+| [x ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | Etudiant 1<br> | À faire |          |
+| [ ]  | Pannes insérées, dont une qui chevauche deux mois                             | Etudiant 1     | À faire |          |
+|      |                                                                               |                |         |          |
 
 ## 3. Saisie des tournées
 
