@@ -15,11 +15,11 @@
 
 | Champ                             | Valeur                                              |
 | --------------------------------- | --------------------------------------------------- |
-| Étudiant 1 : nom, prénom          | ANDRIAMIHARISOA Riana Ezekiel                       |
-| Étudiant 1 : numéro étudiant      | ETU004738                                           |
+| Étudiant 1 : nom, prénom          | RAZAFINDRAIBE Tsilavina Mendrika Fanantenana                  |
+| Étudiant 1 : numéro étudiant      | ETU004634                                           |
 | Étudiant 1 : user Git             |                                                     |
-| Étudiant 2 : nom, prénom          | RAMILIJAONA Harindranto Koloina                     |
-| Étudiant 2 : numéro étudiant      | ETU005031                                           |
+| Étudiant 2 : nom, prénom          | RAVALOMANANA Famenontsoa Tokiniaina                    |
+| Étudiant 2 : numéro étudiant      | ETU004935                                           |
 | Étudiant 2 : user Git             |                                                     |
 | SGBD choisi (MySQL ou PostgreSQL) | MySQL                                               |
 | Lien du dépôt Git                 | https://github.com/Tsilaviina/TP-Preparation-Examen |
@@ -46,18 +46,18 @@
 | ✔    | Tâche                                                                      | Qui        | Statut  | Remarque |
 | ---- | -------------------------------------------------------------------------- | ---------- | ------- | -------- |
 | [ x] | Dépôt Git créé et partagé avec l'enseignant                                | Etudiant 1 | À faire |          |
-| [ ]  | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Etudiant 1 | À faire |          |
-| [ ]  | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | Etudiant 1 | À faire |          |
-| [ ]  | Connexion à la base configurée et testée                                   | Etudiant 1 | À faire |          |
-| [ ]  | Répartition des tâches entre les deux membres du binôme                    | Etudiant 1 | À faire |          |
-| [ ]  | Lecture complète du sujet et liste des questions au besoin                 | Etudiant 1 | À faire |          |
+| [ x]  | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Etudiant 1 | À faire |          |
+| [x ] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | Etudiant 1 | À faire |          |
+| [x ] | Connexion à la base configurée et testée                                   | Etudiant 1 | À faire |          |
+| [x ] | Répartition des tâches entre les deux membres du binôme                    | Etudiant 1 | À faire |          |
+| [x ] | Lecture complète du sujet et liste des questions au besoin                 | Etudiant 1 | À faire |          |
 
 ## 1. Conception de la base de données
 
 | ✔   | Tâche                                                                                              | Qui        | Statut  | Remarque |
 | --- | -------------------------------------------------------------------------------------------------- | ---------- | ------- | -------- |
-| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Etudiant 2 | À faire |          |
-| [ ] | Modèle conceptuel de données (MCD) dessiné                                                         | Etudiant 2 | À faire |          |
+| [ x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Etudiant 2 | À faire |          |
+| [ x] | Modèle conceptuel de données (MCD) dessiné                                                         | Etudiant 2 | À faire |          |
 | [ ] | Modèle logique de données (MLD) rédigé                                                             | Etudiant 2 | À faire |          |
 | [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  | Etudiant 2 | À faire |          |
 | [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             | Etudiant 2 | À faire |          |
