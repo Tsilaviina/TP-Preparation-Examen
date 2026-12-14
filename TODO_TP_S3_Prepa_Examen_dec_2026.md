@@ -13,17 +13,17 @@
 
 ## Identification du groupe
 
-| Champ                             | Valeur                          |
-| --------------------------------- | ------------------------------- |
-| Étudiant 1 : nom, prénom          | ANDRIAMIHARISOA Riana Ezekiel   |
-| Étudiant 1 : numéro étudiant      | ETU004738                       |
-| Étudiant 1 : user Git             |                                 |
-| Étudiant 2 : nom, prénom          | RAMILIJAONA Harindranto Koloina |
-| Étudiant 2 : numéro étudiant      | ETU005031                       |
-| Étudiant 2 : user Git             |                                 |
-| SGBD choisi (MySQL ou PostgreSQL) | MySQL                           |
-| Lien du dépôt Git                 |                                 |
-| Date de dernière mise à jour      | 14/12/26                        |
+| Champ                             | Valeur                                              |
+| --------------------------------- | --------------------------------------------------- |
+| Étudiant 1 : nom, prénom          | ANDRIAMIHARISOA Riana Ezekiel                       |
+| Étudiant 1 : numéro étudiant      | ETU004738                                           |
+| Étudiant 1 : user Git             |                                                     |
+| Étudiant 2 : nom, prénom          | RAMILIJAONA Harindranto Koloina                     |
+| Étudiant 2 : numéro étudiant      | ETU005031                                           |
+| Étudiant 2 : user Git             |                                                     |
+| SGBD choisi (MySQL ou PostgreSQL) | MySQL                                               |
+| Lien du dépôt Git                 | https://github.com/Tsilaviina/TP-Preparation-Examen |
+| Date de dernière mise à jour      | 14/12/26                                            |
 
 ## Avancement global
 
@@ -43,14 +43,14 @@
 
 ## 0. Préparation
 
-| ✔   | Tâche                                                                      | Qui        | Statut  | Remarque |
-| --- | -------------------------------------------------------------------------- | ---------- | ------- | -------- |
-| [ ] | Dépôt Git créé et partagé avec l'enseignant                                | Etudiant 1 | À faire |          |
-| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Etudiant 1 | À faire |          |
-| [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | Etudiant 1 | À faire |          |
-| [ ] | Connexion à la base configurée et testée                                   | Etudiant 1 | À faire |          |
-| [ ] | Répartition des tâches entre les deux membres du binôme                    | Etudiant 1 | À faire |          |
-| [ ] | Lecture complète du sujet et liste des questions au besoin                 | Etudiant 1 | À faire |          |
+| ✔    | Tâche                                                                      | Qui        | Statut  | Remarque |
+| ---- | -------------------------------------------------------------------------- | ---------- | ------- | -------- |
+| [ x] | Dépôt Git créé et partagé avec l'enseignant                                | Etudiant 1 | À faire |          |
+| [ ]  | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Etudiant 1 | À faire |          |
+| [ ]  | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | Etudiant 1 | À faire |          |
+| [ ]  | Connexion à la base configurée et testée                                   | Etudiant 1 | À faire |          |
+| [ ]  | Répartition des tâches entre les deux membres du binôme                    | Etudiant 1 | À faire |          |
+| [ ]  | Lecture complète du sujet et liste des questions au besoin                 | Etudiant 1 | À faire |          |
 
 ## 1. Conception de la base de données
 
